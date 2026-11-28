@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Chakra Petch', system-ui, sans-serif;
+    --font-tech: 'Orbitron', 'Chakra Petch', system-ui, sans-serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+    background-color: #000000;
+    color: #f4f4f5;
+    font-family: var(--font-sans);
+    overscroll-behavior: none;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-tech {
+  font-family: var(--font-tech);
+}
+
+.font-mono-tech {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes pale-yellow-flash {
+  0%, 49% {
+    background-color: rgba(254, 240, 138, 0.28);
+    border-color: #fef08a;
+    color: #fef9c3;
+    box-shadow: 0 0 18px rgba(254, 240, 138, 0.45);
+  }
+  50%, 100% {
+    background-color: rgba(254, 240, 138, 0.05);
+    border-color: rgba(254, 240, 138, 0.25);
+    color: rgba(254, 240, 138, 0.45);
+    box-shadow: none;
+  }
+}
+
+.animate-pale-yellow-blink {
+  animation: pale-yellow-flash 0.9s steps(1, end) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-pale-yellow-blink {
+    animation: none;
+    background-color: rgba(254, 240, 138, 0.24);
+    border-color: #fef08a;
+    color: #fef9c3;
+  }
+}

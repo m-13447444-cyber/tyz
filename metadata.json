@@ -1,0 +1,6 @@
+{
+  "name": "Quarky Drive Bridge",
+  "description": "Remote vehicle cockpit and simultaneous PictoBlox Python command bridge for Quarky robotics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
